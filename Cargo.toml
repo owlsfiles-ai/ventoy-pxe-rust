@@ -1,0 +1,9 @@
+[package]
+name = "ventoy-pxe-rust"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "PXE boot helpers: iPXE script and dnsmasq config generation plus a read-only TFTP server. Not iPXE/iVentoy."
+
+[profile.release]
+opt-level = 3
